@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aubade fork only. -->
+<resources>
+    <dimen name="fork_alarm_time_size">44sp</dimen>
+    <dimen name="fork_side_margin">24dp</dimen>
+    <dimen name="fork_snooze_height">68dp</dimen>
+    <dimen name="fork_snooze_margin_top">36dp</dimen>
+    <dimen name="fork_hold_size">216dp</dimen>
+    <dimen name="fork_hold_size_land">180dp</dimen>
+    <dimen name="fork_hold_margin_bottom">20dp</dimen>
+    <dimen name="fork_hint_margin_bottom">28dp</dimen>
+</resources>

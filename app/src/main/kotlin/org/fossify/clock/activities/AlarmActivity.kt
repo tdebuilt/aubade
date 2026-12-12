@@ -13,6 +13,7 @@ import android.view.animation.AnimationUtils
 import org.fossify.clock.R
 import org.fossify.clock.databinding.ActivityAlarmBinding
 import org.fossify.clock.extensions.alarmController
+import org.fossify.clock.fork.ForkAlarmScreen // Aubade fork
 import org.fossify.clock.extensions.config
 import org.fossify.clock.extensions.dbHelper
 import org.fossify.clock.extensions.getFormattedTime
@@ -81,6 +82,7 @@ class AlarmActivity : SimpleActivity() {
 
     @SuppressLint("ClickableViewAccessibility")
     private fun setupAlarmButtons() {
+        if (ForkAlarmScreen.show(this, binding, { dismissAlarmAndFinish() }, { snoozeAlarm() })) return // Aubade fork
         binding.reminderDraggableBackground.startAnimation(
             AnimationUtils.loadAnimation(this, R.anim.pulsing_animation)
         )

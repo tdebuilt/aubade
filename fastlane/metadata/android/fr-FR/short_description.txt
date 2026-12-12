@@ -1,1 +1,1 @@
-Appli horloge pratique, légère et open source avec les fonctions essentielles.
+Réveil doux : maintenir pour arrêter, retourner le téléphone pour répéter.

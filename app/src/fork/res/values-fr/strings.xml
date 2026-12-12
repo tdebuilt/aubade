@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aubade fork only. -->
+<resources>
+    <string name="fork_stop">Arrêter</string>
+    <string name="fork_hold">maintenir</string>
+    <string name="fork_hold_a11y">Maintenir pour arrêter le réveil</string>
+    <string name="fork_snooze">Répéter</string>
+    <string name="fork_snooze_minutes">Répéter · %d min</string>
+    <string name="fork_flip_hint">Retournez le téléphone pour répéter</string>
+
+    <string name="fork_settings_stop">Arrêt de l\'alarme</string>
+    <string name="fork_settings_stop_hold">Maintenir appuyé</string>
+    <string name="fork_settings_stop_swipe">Glisser</string>
+    <string name="fork_settings_flip">Retourner le téléphone pour répéter</string>
+    <string name="fork_settings_hold">Durée de l\'appui pour arrêter</string>
+    <string name="fork_settings_seconds">%.1f s</string>
+
+    <string name="fork_sound_dawn_chorus">Chœur de l\'aube</string>
+    <string name="fork_sound_brook">Ruisseau</string>
+    <string name="fork_sound_waves">Vagues calmes</string>
+    <string name="fork_sound_rain_crickets">Pluie et grillons</string>
+    <string name="fork_sound_music_box">Boîte à musique</string>
+    <string name="fork_sound_marimba">Marimba</string>
+    <string name="fork_sound_bells">Cloches</string>
+</resources>

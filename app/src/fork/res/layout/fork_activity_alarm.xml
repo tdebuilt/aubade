@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aubade fork: alarm screen used when the stop gesture is "hold" (ForkAlarmScreen). Hold the disc
+     to stop, tap Snooze or turn the phone over to snooze. -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/reminder_holder"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/reminder_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:textSize="@dimen/reminder_activity_title_size"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Wake up!" />
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/reminder_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/medium_margin"
+        android:textSize="@dimen/fork_alarm_time_size"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/reminder_title"
+        tools:text="06:45" />
+
+    <TextView
+        android:id="@+id/fork_snooze"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/fork_snooze_height"
+        android:layout_marginStart="@dimen/fork_side_margin"
+        android:layout_marginTop="@dimen/fork_snooze_margin_top"
+        android:layout_marginEnd="@dimen/fork_side_margin"
+        android:gravity="center"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/reminder_text"
+        tools:text="Snooze · 10 min" />
+
+    <org.fossify.clock.fork.HoldToStopView
+        android:id="@+id/fork_hold_stop"
+        android:layout_width="@dimen/fork_hold_size"
+        android:layout_height="@dimen/fork_hold_size"
+        android:layout_marginBottom="@dimen/fork_hold_margin_bottom"
+        app:layout_constraintBottom_toTopOf="@+id/fork_flip_hint"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/fork_flip_hint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/fork_hint_margin_bottom"
+        android:text="@string/fork_flip_hint"
+        android:textSize="13sp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

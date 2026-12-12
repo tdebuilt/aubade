@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aubade fork: settings rows inserted under upstream's snooze time row (ForkSettings). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/fork_settings_stop_holder"
+        style="@style/SettingsHolderTextViewStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <org.fossify.commons.views.MyTextView
+            android:id="@+id/fork_settings_stop_label"
+            style="@style/SettingsTextLabelStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/fork_settings_stop" />
+
+        <org.fossify.commons.views.MyTextView
+            android:id="@+id/fork_settings_stop"
+            style="@style/SettingsTextValueStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/fork_settings_stop_label"
+            tools:text="Hold" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/fork_settings_flip_holder"
+        style="@style/SettingsHolderSwitchStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <org.fossify.commons.views.MyMaterialSwitch
+            android:id="@+id/fork_settings_flip"
+            style="@style/SettingsSwitchStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/fork_settings_flip" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/fork_settings_hold_holder"
+        style="@style/SettingsHolderTextViewStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <org.fossify.commons.views.MyTextView
+            android:id="@+id/fork_settings_hold_label"
+            style="@style/SettingsTextLabelStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/fork_settings_hold" />
+
+        <org.fossify.commons.views.MyTextView
+            android:id="@+id/fork_settings_hold"
+            style="@style/SettingsTextValueStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/fork_settings_hold_label"
+            tools:text="1 s" />
+
+    </RelativeLayout>
+
+</LinearLayout>

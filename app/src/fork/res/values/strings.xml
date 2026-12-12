@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aubade fork only. Upstream strings stay untouched so upstream merges do not conflict. -->
+<resources>
+    <string name="fork_app_name" translatable="false">Aubade</string>
+    <!-- Overrides upstream's "Fossify Clock", shown in timer and stopwatch notifications and About. -->
+    <string name="app_name" translatable="false">Aubade</string>
+
+    <string name="fork_stop">Stop</string>
+    <string name="fork_hold">hold</string>
+    <string name="fork_hold_a11y">Hold to stop the alarm</string>
+    <string name="fork_snooze">Snooze</string>
+    <string name="fork_snooze_minutes">Snooze · %d min</string>
+    <string name="fork_flip_hint">Turn the phone over to snooze</string>
+
+    <string name="fork_settings_stop">Stop gesture</string>
+    <string name="fork_settings_stop_hold">Hold</string>
+    <string name="fork_settings_stop_swipe">Swipe</string>
+    <string name="fork_settings_flip">Turn the phone over to snooze</string>
+    <string name="fork_settings_hold">Hold to stop for</string>
+    <string name="fork_settings_seconds">%.1f s</string>
+
+    <string name="fork_sound_dawn_chorus">Dawn chorus</string>
+    <string name="fork_sound_brook">Brook</string>
+    <string name="fork_sound_waves">Calm waves</string>
+    <string name="fork_sound_rain_crickets">Rain and crickets</string>
+    <string name="fork_sound_music_box">Music box</string>
+    <string name="fork_sound_marimba">Marimba</string>
+    <string name="fork_sound_bells">Bells</string>
+</resources>

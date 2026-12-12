@@ -33,6 +33,7 @@ class App : FossifyApp(), LifecycleObserver {
 
     override fun onCreate() {
         super.onCreate()
+        org.fossify.clock.fork.ForkSounds.register(this) // Aubade fork: shipped ringtones
         ProcessLifecycleOwner.get().lifecycle.addObserver(this)
         EventBus.getDefault().register(this)
     }

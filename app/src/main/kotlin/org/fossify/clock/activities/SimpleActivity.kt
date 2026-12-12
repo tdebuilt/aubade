@@ -27,7 +27,7 @@ open class SimpleActivity : BaseSimpleActivity() {
         R.mipmap.ic_launcher_grey_black
     )
 
-    override fun getAppLauncherName() = getString(R.string.app_launcher_name)
+    override fun getAppLauncherName() = getString(R.string.fork_app_name) // Aubade fork: own name in every language
 
     override fun getRepositoryName() = REPOSITORY_NAME
 }

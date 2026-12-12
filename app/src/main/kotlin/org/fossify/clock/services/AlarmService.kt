@@ -15,6 +15,7 @@ import org.fossify.clock.activities.AlarmActivity
 import org.fossify.clock.extensions.alarmController
 import org.fossify.clock.extensions.config
 import org.fossify.clock.extensions.dbHelper
+import org.fossify.clock.fork.FlipToSnooze // Aubade fork
 import org.fossify.clock.helpers.ALARM_ID
 import org.fossify.clock.helpers.ALARM_NOTIFICATION_ID
 import org.fossify.clock.helpers.AlarmNotificationHelper
@@ -49,6 +50,7 @@ class AlarmService : Service() {
     private lateinit var notificationHelper: AlarmNotificationHelper
 
     private val autoDismissHandler = Handler(Looper.getMainLooper())
+    private val flipToSnooze by lazy { FlipToSnooze(this) } // Aubade fork
     private val increaseVolumeHandler = Handler(Looper.getMainLooper())
 
     override fun onCreate() {
@@ -98,6 +100,10 @@ class AlarmService : Service() {
 
         startAlarmEffects(newAlarm)
         startAutoDismiss(config.alarmMaxReminderSecs)
+        // Aubade fork: turning the phone face down snoozes with the configured duration.
+        flipToSnooze.start(config.alarmMaxReminderSecs.seconds.inWholeMilliseconds) {
+            alarmController.snoozeAlarm(newAlarm.id, config.snoozeTime)
+        }
     }
 
     private fun stopActiveAlarm(alarmIdToStop: Int) {
@@ -180,6 +186,7 @@ class AlarmService : Service() {
     }
 
     private fun stopPlayerAndCleanup() {
+        flipToSnooze.stop() // Aubade fork
         mediaPlayer?.stop()
         mediaPlayer?.release()
         mediaPlayer = null

@@ -1,5 +1,6 @@
 package org.fossify.clock.activities
 
+import org.fossify.clock.fork.ForkSettings // Aubade fork
 import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
@@ -90,6 +91,7 @@ class SettingsActivity : SimpleActivity() {
         setupAlarmMaxReminder()
         setupUseSameSnooze()
         setupSnoozeTime()
+        ForkSettings.attach(this, binding.settingsSnoozeTimeHolder) // Aubade fork
         setupTimerMaxReminder()
         setupIncreaseVolumeGradually()
         setupCustomizeWidgetColors()

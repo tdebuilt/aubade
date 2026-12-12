@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aubade fork: landscape variant, label and time on the left, controls on the right. -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/reminder_holder"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/fork_middle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.5" />
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/reminder_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/reminder_activity_title_size"
+        app:layout_constraintBottom_toTopOf="@+id/reminder_text"
+        app:layout_constraintEnd_toStartOf="@+id/fork_middle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:text="Wake up!" />
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/reminder_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/medium_margin"
+        android:textSize="@dimen/fork_alarm_time_size"
+        app:layout_constraintBottom_toTopOf="@+id/fork_snooze"
+        app:layout_constraintEnd_toStartOf="@+id/fork_middle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/reminder_title"
+        tools:text="06:45" />
+
+    <TextView
+        android:id="@+id/fork_snooze"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/fork_snooze_height"
+        android:layout_marginStart="@dimen/fork_side_margin"
+        android:layout_marginTop="@dimen/activity_margin"
+        android:layout_marginEnd="@dimen/fork_side_margin"
+        android:gravity="center"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/fork_middle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/reminder_text"
+        tools:text="Snooze · 10 min" />
+
+    <org.fossify.clock.fork.HoldToStopView
+        android:id="@+id/fork_hold_stop"
+        android:layout_width="@dimen/fork_hold_size_land"
+        android:layout_height="@dimen/fork_hold_size_land"
+        app:layout_constraintBottom_toTopOf="@+id/fork_flip_hint"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/fork_middle"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@+id/fork_flip_hint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/activity_margin"
+        android:text="@string/fork_flip_hint"
+        android:textSize="13sp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/fork_middle"
+        app:layout_constraintTop_toBottomOf="@+id/fork_hold_stop" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

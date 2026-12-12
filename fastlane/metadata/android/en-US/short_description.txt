@@ -1,1 +1,1 @@
-Handy, lightweight, open-source clock app with essential features.
+Gentle alarm clock: hold to stop, turn the phone over to snooze.
