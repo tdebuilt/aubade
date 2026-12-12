@@ -72,7 +72,7 @@ environment variables. Without any of them the release APK is unsigned.
 
 ## Before a Play Store release
 
-- Privacy policy (the app collects nothing and has no network access of its own).
+- Privacy policy: [`PRIVACY_POLICY.md`](../PRIVACY_POLICY.md), to give as the store listing's policy URL.
 - Permission declarations: `USE_EXACT_ALARM`, `USE_FULL_SCREEN_INTENT` (alarm clock: allowed use),
   `FOREGROUND_SERVICE_SPECIAL_USE` and `SYSTEM_ALERT_WINDOW` (inherited from upstream; remove if not needed).
 - Screenshots and feature graphic of Aubade (upstream's were removed with its listings).

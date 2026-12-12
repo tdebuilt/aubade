@@ -71,7 +71,7 @@ not ring twice.
 ## Privacy
 
 Aubade has no internet permission: it collects nothing, has no account, no ads and no tracking. Alarms,
-timers and settings stay on the phone.
+timers and settings stay on the phone. See [`PRIVACY_POLICY.md`](PRIVACY_POLICY.md).
 
 ## Build from source
 
