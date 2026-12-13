@@ -152,6 +152,21 @@ android {
         lintConfig = rootProject.file("lint.xml")
     }
 
+    // Aubade fork: the store screenshots are rendered on the JVM by Robolectric, only on request (-Pscreenshots).
+    testOptions {
+        unitTests.isIncludeAndroidResources = true
+        unitTests.all {
+            it.jvmArgs("--add-exports=java.base/jdk.internal.access=ALL-UNNAMED", "--add-opens=java.base/java.io=ALL-UNNAMED")
+            it.systemProperty("screenshots", if (project.hasProperty("screenshots")) "on" else "off")
+            // One JVM per language, and no build cache, which would skip writing the images.
+            if (project.hasProperty("screenshots")) {
+                it.setForkEvery(1)
+                it.outputs.upToDateWhen { false }
+                it.outputs.cacheIf { false }
+            }
+        }
+    }
+
     bundle {
         language {
             enableSplit = false
@@ -182,6 +197,7 @@ dependencies {
     ksp(libs.androidx.room.compiler)
     detektPlugins(libs.compose.detekt)
     testImplementation("junit:junit:4.13.2") // Aubade fork: unit tests of the fork code
+    testImplementation("org.robolectric:robolectric:4.17") // Aubade fork: store screenshots
 }
 
 // Aubade fork: only the foss flavor is built.

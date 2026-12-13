@@ -15,6 +15,13 @@ What Aubade adds:
 - **Seven gentle ringtones**: dawn chorus, brook, calm waves, rain and crickets (public domain
   recordings), music box, marimba and bells (original synths).
 
+<p>
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" alt="Ringing alarm" width="180">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" alt="Alarms" width="180">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" alt="Clock" width="180">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/5.png" alt="Settings" width="180">
+</p>
+
 ## Install
 
 Aubade needs Android 8.0 or later. It is not on Google Play or F-Droid: it is distributed as an APK in this

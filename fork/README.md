@@ -70,10 +70,18 @@ A release build is signed with `keystore.properties` at the repository root (see
 `keystore.properties_sample`), otherwise `~/.android/aubade-release.properties`, otherwise the `SIGNING_*`
 environment variables. Without any of them the release APK is unsigned.
 
+## Store screenshots and F-Droid
+
+The screenshots in `fastlane/metadata` are rendered without a phone, with invented alarms:
+`./gradlew testFossDebugUnitTest -Pscreenshots --tests '*StoreScreenshots*'`.
+
+Aubade is not on F-Droid yet. The draft recipe is
+[`fdroid/io.github.tdebuilt.aubade.yml`](fdroid/io.github.tdebuilt.aubade.yml).
+
 ## Before a Play Store release
 
 - Privacy policy: [`PRIVACY_POLICY.md`](../PRIVACY_POLICY.md), to give as the store listing's policy URL.
 - Permission declarations: `USE_EXACT_ALARM`, `USE_FULL_SCREEN_INTENT` (alarm clock: allowed use),
   `FOREGROUND_SERVICE_SPECIAL_USE` and `SYSTEM_ALERT_WINDOW` (inherited from upstream; remove if not needed).
-- Screenshots and feature graphic of Aubade (upstream's were removed with its listings).
+- Feature graphic of Aubade (upstream's was removed with its listings).
 - Play App Signing re-signs with Google's key: Play builds and builds signed here do not update each other.

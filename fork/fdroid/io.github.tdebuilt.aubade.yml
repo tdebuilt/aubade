@@ -1,0 +1,35 @@
+# Draft recipe for fdroiddata (metadata/io.github.tdebuilt.aubade.yml). Not submitted yet.
+# Before submitting: set versionName, versionCode and commit to the latest release, then run
+# `fdroid lint` and `fdroid build`.
+Categories:
+  - Alarm Clock
+  - Clock
+  - Stopwatch
+  - Timer
+License: GPL-3.0-only
+AuthorName: tdebuilt
+SourceCode: https://github.com/tdebuilt/aubade
+IssueTracker: https://github.com/tdebuilt/aubade/issues
+Changelog: https://github.com/tdebuilt/aubade/releases
+
+AutoName: Aubade
+
+RepoType: git
+Repo: https://github.com/tdebuilt/aubade.git
+Binaries: https://github.com/tdebuilt/aubade/releases/download/v%v/aubade-%v.apk
+
+Builds:
+  - versionName: 1.1.0
+    versionCode: 11
+    commit: b40ae6b574e8c45d46f7e623c1bfd78b91e747fb
+    subdir: app
+    gradle:
+      - foss
+
+AllowedAPKSigningKeys: 40bac6f0472158f0fe0b080170549e74f220a37aef28e7c5b31bed3a780d3524
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[\d.]+$
+UpdateCheckData: fork/version.properties|code=(\d+)|.|name=(.*)
+CurrentVersion: 1.1.0
+CurrentVersionCode: 11
