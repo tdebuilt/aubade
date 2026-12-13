@@ -88,3 +88,5 @@ See [`fork/README.md`](fork/README.md): what the fork changes, build, signing an
 
 GPL-3.0, like Fossify Clock: see [`LICENSE`](LICENSE). Fossify Clock © Fossify. Aubade changes © 2026
 tdelix. Aubade is not affiliated with Fossify.
+
+More from the same author: [github.com/tdebuilt](https://github.com/tdebuilt).
